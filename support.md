@@ -2,6 +2,10 @@
 
 Keyvow keeps paid group-buy orders, original promises, evidence, partial deliveries, and personal review dates together on your iPhone.
 
+[Download Keyvow free on the App Store](https://apps.apple.com/us/app/keyvow-group-buy-orders/id6836673747)
+
+**New to group-buy order tracking?** Use [the two-minute checklist](group-buy-guide.html), or share its copyable note in a runner's post-purchase guide.
+
 ## Common questions
 
 ### Do I need an account?

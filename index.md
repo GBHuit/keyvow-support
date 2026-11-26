@@ -3,6 +3,13 @@
 Every promise, kept.  
 每笔团购，承诺如初。
 
+[Download Keyvow free on the App Store](https://apps.apple.com/us/app/keyvow-group-buy-orders/id6836673747)
+
+## For group-buy participants and runners
+
+- [The two-minute order-record checklist](group-buy-guide.html)
+- Includes a copyable note that runners can add to a post-purchase guide.
+
 ## English
 - [Support](support.html)
 - [Privacy Policy](privacy.html)
