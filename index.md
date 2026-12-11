@@ -21,3 +21,10 @@ Every promise, kept.
 Keyvow is a local-first personal order organizer. It has no account system, advertising trackers, analytics SDKs, or developer-operated order database.
 
 键诺是一款本地优先的个人订单整理应用。没有账号体系、广告追踪、分析 SDK，也没有保存订单数据的开发者服务器。
+
+- [Twelve Tools](https://twelve.tools)
+- [Fazier](https://fazier.com)
+
+<a href="https://smollaunch.com" target="_blank" rel="noopener">
+  <img src="https://smollaunch.com/badges/featured.svg" alt="Featured on Smol Launch" loading="lazy" width="250" height="60" />
+</a>
