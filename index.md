@@ -29,3 +29,6 @@ Keyvow is a local-first personal order organizer. It has no account system, adve
   <img src="https://smollaunch.com/badges/featured.svg" alt="Featured on Smol Launch" loading="lazy" width="250" height="60" />
 </a>
 <a href="https://startupfa.me/s/chatgpt-1?utm_source=apps.apple.com" target="_blank"><img src="https://startupfa.me/badge?t=classic&theme=default" alt="Keyvow - Featured on Startup Fame" width="171" height="54" /></a>
+<a href="https://startupbase.io/products/keyvow?utm_source=startupbase&utm_medium=badge&utm_campaign=launch-badge-light" target="_blank" rel="noopener noreferrer">
+  <img src="https://statics.startupbase.io/site/badges/launched-on-sb.svg" alt="Launched on StartupBase" height="55" style="height:55px;width:auto;" />
+</a>
