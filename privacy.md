@@ -36,3 +36,7 @@ Any material change to this policy will be posted on the same public page with a
 
 ## Contact
 For privacy questions or support, contact the developer through the public GitHub profile: https://github.com/GBHuit
+
+<a href="https://startupbase.io/products/keyvow?utm_source=startupbase&utm_medium=badge&utm_campaign=launch-badge-light" target="_blank" rel="noopener noreferrer">
+  <img src="https://statics.startupbase.io/site/badges/launched-on-sb.svg" alt="Launched on StartupBase" height="55" style="height:55px;width:auto;" />
+</a>
