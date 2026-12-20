@@ -3,322 +3,154 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#131524">
-  <meta name="description" content="Sign up once for the caretaker. and SceneStep betas on Apple TestFlight.">
-  <meta property="og:title" content="Join the TestFlight betas">
-  <meta property="og:description" content="One signup for caretaker. and SceneStep.">
+  <meta name="theme-color" content="#f8ebdc">
+  <meta name="description" content="A TestFlight invitation for caretaker. and SceneStep.">
+  <meta property="og:title" content="帮我试试这两个 App 吧">
+  <meta property="og:description" content="caretaker. 和 SceneStep 的 TestFlight 邀请">
+  <meta name="robots" content="noindex,nofollow,noarchive">
   <link rel="canonical" href="https://shanhece.net/testflight/">
-  <title>TestFlight sign-up · caretaker. &amp; SceneStep</title>
+  <title>caretaker. &amp; SceneStep · TestFlight</title>
   <style>
-    *, *::before, *::after { box-sizing: border-box; }
+    * { box-sizing: border-box; }
     [hidden] { display: none !important; }
-
-    html { color-scheme: dark; }
-
+    :root { color-scheme: light; --ink:#41291f; --muted:#775848; --clay:#a84425; --line:#e8d5c0; }
     body {
+      margin: 0;
       min-height: 100vh;
       min-height: 100svh;
-      margin: 0;
+      padding: clamp(1.25rem,6vh,4.5rem) 1rem;
+      display: grid;
+      place-items: center;
       background:
-        radial-gradient(ellipse at 9% 3%, #273454 0, transparent 53%),
-        radial-gradient(ellipse at 110% 88%, #372441 0, transparent 52%),
-        #131524;
-      color: #f9f4ea;
-      font: 1rem/1.5 system-ui, -apple-system, sans-serif;
+        radial-gradient(ellipse at 12% 6%,#ffe0bb7a,transparent 62%),
+        radial-gradient(ellipse at 94% 91%,#f2c3a773,transparent 60%),#f8ebdc;
+      color: var(--ink);
+      font: 1rem/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+      -webkit-font-smoothing: antialiased;
     }
-
     main {
-      width: min(100%, 72rem);
-      margin: 0 auto;
-      padding: clamp(3rem, 12vh, 8rem) clamp(1rem, 4vw, 3rem) 2rem;
-    }
-
-    .layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-      align-items: center;
-      gap: clamp(2rem, 6.4vw, 5rem);
-    }
-
-    .platform {
-      margin: 0 0 .9rem;
-      color: #eed6a5;
-      font-size: .875rem;
-      font-weight: 650;
-      letter-spacing: .075em;
-    }
-
-    h1, h2, h3 { margin: 0; }
-
-    h1 {
-      max-width: 12ch;
-      font: 400 clamp(3.6rem, 7vw, 6rem)/.99 Georgia, serif;
-      letter-spacing: -.055em;
-      text-wrap: balance;
-    }
-
-    .intro {
-      max-width: 31rem;
-      margin: 1rem 0 0;
-      color: #d0ccda;
-      font-size: clamp(.98rem, 2vw, 1.13rem);
-    }
-
-    .apps {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: .75rem;
-      margin-top: clamp(1.3rem, 3.2vw, 2.45rem);
-    }
-
-    .app {
-      --app-glow: #2d3b5b;
+      width: min(100%,33.5rem);
       min-width: 0;
-      padding: .9rem;
-      border: 1px solid #fff2;
-      border-radius: 1.05rem;
-      background: radial-gradient(ellipse at top left, var(--app-glow), transparent 86%), #171c2c;
+      padding: clamp(1.4rem,5vw,2.65rem);
+      border: 1px solid #e9d1b7;
+      border-radius: 1.65rem;
+      box-shadow: 0 1.3rem 4rem #7632110e,0 .2rem .6rem #76471806;
+      background: #fffaf2;
     }
-
-    .app.scenestep {
-      --app-glow: #453455;
-      background-color: #211a2c;
+    header { position: relative; }
+    header svg { position:absolute; right:0; top:-.15rem; width:5.6rem; height:auto; color:#b95734; pointer-events:none; }
+    h1,h2,p { margin:0; }
+    .platform { color:var(--clay); font-size:.84rem; font-weight:600; }
+    h1 {
+      max-width: 88%;
+      margin-top:.62rem;
+      font: normal 2.18rem/1.16 Georgia,serif;
+      letter-spacing:-.035em;
+      text-wrap:balance;
     }
-
-    .app-title {
-      display: flex;
-      align-items: center;
-      gap: .6rem;
+    :lang(zh-Hans) h1 { font:650 clamp(1.65rem,5.6vw,2.04rem)/1.3 system-ui,sans-serif; letter-spacing:-.03em; }
+    .intro { margin-top:.78rem; color:#634539; text-wrap:pretty; }
+    .apps { margin:1.38rem 0; border-block:1px solid var(--line); }
+    .app { display:grid; align-items:center; grid-template-columns:auto 1fr; gap:.85rem; padding:1rem 0; }
+    .app + .app { border-top:1px solid #eedfcd; }
+    .app img { display:block; width:3.25rem; height:3.25rem; border-radius:23%; box-shadow:0 2px 5px #351a0d10; }
+    .name { display:flex; align-items:baseline; gap:.45rem; flex-wrap:wrap; }
+    h2 { font-size:1.06rem; line-height:1.3; letter-spacing:-.015em; }
+    .name span { color:var(--muted); font-size:.78rem; }
+    .app p { color:#715347; font-size:.91rem; margin-top:.16rem; }
+    form { position:relative; }
+    label { font-size:.96rem; font-weight:600; }
+    input[type="email"],button {
+      display:block; width:100%; min-height:3rem; padding:.69rem .95rem;
+      border:1px solid transparent; border-radius:.83rem; font:inherit;
     }
-
-    .app img {
-      display: block;
-      width: 2.5rem;
-      height: 2.5rem;
-      flex: 0 0 auto;
-      border-radius: 23%;
-      box-shadow: 0 0 0 1px #ffffff18, 0 .25rem .7rem #08081460;
+    input[type="email"] { margin-top:.48rem; color:var(--ink); background:#fffefa; border-color:#cdad94; }
+    input::placeholder { color:#8b7063; }
+    button { margin-top:.65rem; background:var(--clay); color:white; font-weight:600; cursor:pointer; }
+    button:hover:not(:disabled) { background:#90381c; }
+    button:disabled { background:#99513b; cursor:wait; }
+    [data-closed] button:disabled { cursor:default; background:#98563f; }
+    input:disabled { background:#f9f0e5; opacity:1; }
+    .instructions { font-size:.92rem; color:#65493c; margin-top:.85rem; }
+    .consent,.fallback { margin-top:.76rem; font-size:.8rem; color:var(--muted); }
+    .trap { position:absolute; height:1px; width:1px; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+    .feedback:not(:empty) { margin-top:.9rem; font-size:.92rem; color:#7d3b24; }
+    .feedback[data-state="success"] { margin-top:0; color:#5e422e; font-size:1rem; }
+    .feedback[data-state="error"] { color:#a12212; }
+    a { color:var(--clay); text-underline-offset:.18em; }
+    footer { font-size:.85rem; margin-top:1.25rem; color:var(--muted); }
+    a:focus-visible,input:focus-visible,button:focus-visible,.feedback:focus-visible { outline:3px solid #cc723d; outline-offset:3px; }
+    @media (max-width:36rem) {
+      body { padding:0; display:block; background:#fff8ed; }
+      main { width:100%; max-width:30rem; margin:auto; padding:clamp(1.75rem,6vh,3rem) clamp(1.2rem,6.1vw,2.3rem) 1.7rem; border:0; background:transparent; box-shadow:none; }
+      header svg { width:4.55rem; top:-.55rem; }
+      h1 { max-width:100%; font-size:1.95rem; margin-top:.9rem; }
+      .app { padding:.9rem 0; gap:.75rem; }
+      .app img { width:2.85rem; height:2.85rem; }
+      .apps { margin:1.16rem 0; }
     }
-
-    .app h2 {
-      font-size: clamp(.95rem, 1.7vw, 1.11rem);
-      line-height: 1.15;
-      letter-spacing: -.02em;
-    }
-
-    .app p {
-      margin: .68rem 0 0;
-      color: #d9d3e1;
-      font-size: .84rem;
-      line-height: 1.4;
-    }
-
-    .signup {
-      padding: clamp(1.35rem, 4vw, 2.6rem);
-      border: 1px solid #d4bed645;
-      border-radius: 1.5rem;
-      background: linear-gradient(145deg, #262337, #1a1b2b 82%);
-      box-shadow: 0 1.4rem 3.5rem #0c0d173d;
-    }
-
-    .signup h2 {
-      font: 400 clamp(1.85rem, 4.1vw, 2.65rem)/1.12 Georgia, serif;
-      letter-spacing: -.035em;
-    }
-
-    .signup form { position: relative; margin-top: 1.35rem; }
-
-    label {
-      display: block;
-      margin-bottom: .4rem;
-      font-size: .91rem;
-      font-weight: 550;
-    }
-
-    input[type="email"], button {
-      width: 100%;
-      min-height: 3.2rem;
-      border: 1px solid transparent;
-      border-radius: .7rem;
-      font: inherit;
-    }
-
-    input[type="email"] {
-      padding: .72rem .85rem;
-      border-color: #655e72;
-      background: #141523;
-      color: #f9f4ea;
-    }
-
-    input[type="email"]::placeholder { color: #ada6b7; }
-
-    button {
-      margin-top: .72rem;
-      padding: .65rem 1rem;
-      background: #efd3a0;
-      color: #271b22;
-      font-weight: 680;
-      cursor: pointer;
-      transition: background-color .16s ease;
-    }
-
-    button:hover:not(:disabled) { background: #ffe5b6; }
-    button:disabled { opacity: .7; cursor: wait; }
-
-    .consent, .fallback {
-      margin: .9rem 0 0;
-      color: #c4bdcd;
-      font-size: .82rem;
-      line-height: 1.5;
-    }
-
-    .trap {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      margin: -1px;
-      clip-path: inset(50%);
-      overflow: hidden;
-      white-space: nowrap;
-    }
-
-    .feedback { margin: 0; }
-
-    .feedback:not(:empty) {
-      margin-top: .85rem;
-      padding: .7rem .8rem;
-      border: 1px solid #ffffff28;
-      border-radius: .65rem;
-      background: #ffffff09;
-      color: #eee8f2;
-      font-size: .9rem;
-    }
-
-    .feedback[data-state="error"] { color: #ffd1c8; }
-
-    .feedback[data-state="success"] {
-      padding: .9rem 1rem;
-      border-color: #94c5a838;
-      background: #22403544;
-      color: #d9f3e3;
-    }
-
-    a:focus-visible, input:focus-visible, button:focus-visible, .feedback:focus-visible {
-      outline: 2px solid #f7d7a3;
-      outline-offset: 3px;
-    }
-
-    footer {
-      margin-top: clamp(1.3rem, 4vw, 2.45rem);
-      color: #c4bdcd;
-      font-size: .9rem;
-    }
-
-    footer a { color: #f9f4ea; text-underline-offset: .19em; }
-    footer a:hover { color: #ffe5b6; }
-
-    :lang(zh-Hans) h1, :lang(zh-Hans) .signup h2 {
-      font-family: system-ui, -apple-system, sans-serif;
-      font-weight: 680;
-      letter-spacing: -.035em;
-    }
-
-    :lang(zh-Hans) h1 { font-size: clamp(2.45rem, 5.8vw, 4.5rem); }
-    :lang(zh-Hans) .signup h2 { font-size: clamp(1.5rem, 3.4vw, 2rem); }
-
-    @media (max-width: 51rem) {
-      main {
-        max-width: 36rem;
-        padding-top: clamp(1.6rem, 6vh, 3rem);
-      }
-
-      .layout { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; }
-      .platform { margin-bottom: .55rem; }
-      h1 { max-width: none; font-size: clamp(2.85rem, 9vw, 4.4rem); }
-      .intro { margin-top: .62rem; }
-      .signup form { margin-top: .95rem; }
-    }
-
-    @media (max-width: 25rem) {
-      .apps { gap: .55rem; }
-      .app { padding: .63rem; }
-      .app-title { gap: .42rem; }
-      .app img { width: 2rem; height: 2rem; }
-      .app p { margin-top: .48rem; font-size: .79rem; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      button { transition: none; }
+    @media (max-width:22rem) {
+      :lang(zh-Hans) h1 { font-size:1.44rem; }
+      .app p { font-size:.85rem; }
     }
   </style>
 </head>
 <body>
   <main>
-    <div class="layout">
-      <div>
-        <header>
-          <p class="platform">Apple TestFlight</p>
-          <h1 data-zh="一次报名，试用两款 App">Try both betas</h1>
-          <p class="intro" data-zh="填一次邮箱，分别接受 Apple 发来的两份邀请。体验两款 App 需要 iOS 26 或更新版本。">Enter your email once, then accept each of Apple’s two invitations. To try both apps, you’ll need iOS 26 or later.</p>
-        </header>
-
-        <div class="apps">
-          <article class="app" aria-labelledby="caretaker-title">
-            <div class="app-title">
-              <img src="caretaker.png" width="256" height="256" alt="">
-              <h2 id="caretaker-title">caretaker.</h2>
-            </div>
-            <p data-zh="体验表盘、翻转和切换款式。需要 iOS 26 或更新版本。">Explore the dial, flip it over, and switch styles. Requires iOS 26 or later.</p>
-          </article>
-
-          <article class="app scenestep" aria-labelledby="scenestep-title">
-            <div class="app-title">
-              <img src="scenestep.png" width="256" height="256" alt="">
-              <h2 id="scenestep-title">SceneStep</h2>
-            </div>
-            <p data-zh="把愿望变成看得见的场景，今天就迈出一步。需要 iOS 18 或更新版本。">Picture what you want, then take one small step today. Requires iOS 18 or later.</p>
-          </article>
+    <header>
+      <p class="platform">TestFlight</p>
+      <svg viewBox="0 0 102 54" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 36c12 12 34 7 33-3-1-9-14-6-12 4s17 11 30-1" stroke-dasharray="3.4 4.8"/>
+        <path d="M47 20 97 4 80 44 67 31 58 39 60 26Z" fill="#ffdfb9"/>
+        <path d="m47 20 13 6L97 4M58 39l9-8L97 4M67 31l13 13" />
+      </svg>
+      <h1 data-zh="有空帮我试试？">Could you try these for me?</h1>
+      <p class="intro" data-zh="最近做了两个 App，想听听你的感受。哪里不好用，直接跟我说就好。谢谢啦！">I’ve been working on two apps. If anything feels confusing or awkward, just let me know. Thanks!</p>
+    </header>
+    <div class="apps">
+      <article class="app" aria-labelledby="caretaker-title">
+        <img src="caretaker.png" width="256" height="256" alt="">
+        <div>
+          <div class="name"><h2 id="caretaker-title">caretaker.</h2><span>iOS 26+</span></div>
+          <p data-zh="拨拨表冠，把表翻过来，换个款式试试。">Turn the crown, flip the watch over and try a different style.</p>
         </div>
-      </div>
-
-      <section class="signup" aria-labelledby="signup-title">
-        <h2 id="signup-title" data-zh="申请测试邀请">Request your invites</h2>
-
-        <p class="fallback" id="signup-fallback">
-          Enable JavaScript to sign up. <span lang="zh-Hans">请启用 JavaScript 后报名。</span>
-        </p>
-
-        <form id="signup-form" method="post" action="/api/signup" hidden>
-          <label for="email" data-zh="邮箱地址">Email address</label>
-          <input id="email" type="email" placeholder="you@example.com" maxlength="254" autocomplete="email"
-                 autocapitalize="none" spellcheck="false" aria-describedby="signup-consent" required>
-
-          <div class="trap" aria-hidden="true">
-            <label for="website">Leave this field blank</label>
-            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
-          </div>
-
-          <button id="signup-submit" type="submit" data-zh="报名参加两个测试">Request both invites</button>
-          <p class="consent" id="signup-consent" data-zh="报名即同意我们仅用这个邮箱处理这两款 App 的 TestFlight 邀请。处理完毕后，我们会从报名队列删除邮箱。Apple 仍会保留你的 TestFlight 测试者记录。">By signing up, you agree that we’ll use your email only to process these two TestFlight invitations. We remove it from our sign-up queue after processing. Apple keeps your TestFlight tester record.</p>
-        </form>
-
-        <p class="feedback" id="signup-feedback" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></p>
-      </section>
+      </article>
+      <article class="app" aria-labelledby="scenestep-title">
+        <img src="scenestep.png" width="256" height="256" alt="">
+        <div>
+          <div class="name"><h2 id="scenestep-title">SceneStep</h2><span>iOS 18+</span></div>
+          <p data-zh="写个愿望，再记下你想做的第一步。">Write down a wish and the first step you’d like to take.</p>
+        </div>
+      </article>
     </div>
-
+    <section aria-label="TestFlight">
+      <p class="fallback" id="signup-fallback">Please enable JavaScript. <span lang="zh-Hans">请先打开 JavaScript。</span></p>
+      <form id="signup-form" method="post" action="/api/signup" hidden>
+        <label for="email" data-zh="你的邮箱">Your email</label>
+        <input id="email" type="email" placeholder="you@example.com" maxlength="254" autocomplete="email"
+               autocapitalize="none" spellcheck="false" aria-describedby="instructions signup-consent" required>
+        <div class="trap" aria-hidden="true">
+          <label for="website">Leave this field blank</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <button id="signup-submit" type="submit" data-zh="发两份邀请到我的邮箱">Email me both invitations</button>
+        <p id="instructions" class="instructions" data-zh="Apple 会分两封邮件发来邀请。用 iPhone 点开每封邮件里的链接，在 TestFlight 里分别接受就好。">Apple will send two emails. Open each link on your iPhone and accept the invitation in TestFlight.</p>
+        <p class="consent" id="signup-consent" data-zh="邮箱只用来发这两份邀请，处理完就从这里删除。Apple 会保留测试记录。">Your email is only used for these invitations and is removed from this page’s records after processing. Apple keeps your TestFlight record.</p>
+      </form>
+      <p class="feedback" id="signup-feedback" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></p>
+    </section>
     <footer>
-      <span data-zh="还没安装 TestFlight？">Need TestFlight?</span>
-      <a href="https://apps.apple.com/app/testflight/id899247664" data-zh="从 App Store 下载">Download it from the App Store</a>
+      <span data-zh="还没装 TestFlight？">Don’t have TestFlight?</span>
+      <a href="https://apps.apple.com/app/testflight/id899247664" data-zh="在 App Store 下载">Get it on the App Store</a>
     </footer>
   </main>
-
   <script>
     const isChinese = /^zh(?:-|$)/i.test(navigator.language);
     const language = isChinese ? 'zh' : 'en';
 
     if (isChinese) {
       document.documentElement.lang = 'zh-Hans';
-      document.title = 'TestFlight 测试报名 · caretaker. 与 SceneStep';
+      document.title = 'caretaker. 和 SceneStep · TestFlight 邀请';
       for (const element of document.querySelectorAll('[data-zh]')) {
         element.textContent = element.dataset.zh;
       }
@@ -327,11 +159,11 @@
     const messages = {
       pending: {
         en: 'Sending your request…',
-        zh: '正在提交报名…',
+        zh: '正在提交…',
       },
       received: {
-        en: 'Request received. Apple will email you for each beta you haven’t joined. If you’re new to both, accept the two invitations separately.',
-        zh: '已收到报名。Apple 会为你尚未加入的测试分别发邮件。如果两款都还没加入，请分别接受两份邀请。',
+        en: 'Thanks! I’ve got your request. Open each email from Apple on your iPhone and accept it in TestFlight. If you’ve already joined one, you won’t get a second invite for it.',
+        zh: '收到啦，谢谢你！两封邮件可能会一前一后到。在 iPhone 上分别点开，用 TestFlight 接受邀请就好。已经加入的 App 不会重复发邀请。',
       },
       invalid: {
         en: 'Check your email address and try again.',
@@ -346,8 +178,8 @@
         zh: '请求过于频繁，请稍等再试。',
       },
       unavailable: {
-        en: 'Sign-up is temporarily unavailable. Please try again in a few minutes.',
-        zh: '报名服务暂时不可用，请几分钟后重试。',
+        en: 'Invitations are on hold. Please try again a little later.',
+        zh: '这会儿发不了邀请，晚点再试试吧。',
       },
       uncertain: {
         en: 'We couldn’t confirm your request. Please check your connection and try again.',
@@ -434,9 +266,10 @@
       email.disabled = true;
       submit.disabled = true;
       document.getElementById('signup-consent').hidden = true;
+      document.getElementById('instructions').hidden = true;
       feedback.textContent = isChinese
-        ? '报名暂未开放。两款 App 都可供外部测试后，请刷新页面再报名。'
-        : 'Sign-up is paused. Refresh this page once both betas are available.';
+        ? '我还在准备测试版，暂时不用填邮箱。'
+        : 'I’m still getting the apps ready. No need to enter your email yet.';
     }
   </script>
 </body>
