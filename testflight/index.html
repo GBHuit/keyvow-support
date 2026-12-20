@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101321">
+  <meta name="description" content="Join the caretaker. and SceneStep betas in Apple TestFlight.">
+  <meta property="og:title" content="TestFlight betas">
+  <meta property="og:description" content="Choose caretaker. or SceneStep and join in TestFlight.">
+  <link rel="canonical" href="https://shanhece.net/testflight/">
+  <title>TestFlight betas · caretaker. &amp; SceneStep</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    html { color-scheme: dark; }
+
+    body {
+      min-height: 100svh;
+      margin: 0;
+      color: #f7f4ef;
+      background:
+        radial-gradient(ellipse at 14% 16%, #233151 0, transparent 44%),
+        radial-gradient(ellipse at 93% 73%, #302143 0, transparent 43%),
+        #101321;
+      font: 1rem/1.55 system-ui, sans-serif;
+    }
+
+    main {
+      max-width: 59rem;
+      margin: 0 auto;
+      padding: clamp(3rem, 10vh, 7rem) 1.5rem 2.5rem;
+    }
+
+    header { margin-bottom: clamp(1.75rem, 5vh, 3rem); }
+
+    h1 {
+      margin: 0;
+      font: 400 clamp(2.7rem, 7vw, 5rem)/1.04 Georgia, serif;
+      letter-spacing: -.045em;
+    }
+
+    header p {
+      max-width: 36rem;
+      margin: .85rem 0 0;
+      color: #c6c8d7;
+      font-size: 1.0625rem;
+    }
+
+    .apps {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .app {
+      --panel: #161d2e;
+      --light: #293b5a;
+      --button: #ebd7a8;
+      --ink: #201b11;
+      display: grid;
+      grid-template-rows: 1fr auto;
+      gap: 1.5rem;
+      padding: clamp(1.15rem, 4vw, 1.9rem);
+      border: 1px solid #ffffff24;
+      border-radius: 1.5rem;
+      background: radial-gradient(ellipse at top left, var(--light), transparent 80%), var(--panel);
+      box-shadow: 0 1rem 2.5rem #090b1330;
+    }
+
+    .scenestep {
+      --panel: #21192e;
+      --light: #423254;
+      --button: #e5d5fb;
+      --ink: #211632;
+    }
+
+    .app-info {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(.9rem, 3vw, 1.45rem);
+    }
+
+    .app img {
+      width: clamp(3.75rem, 10vw, 5.15rem);
+      height: auto;
+      border-radius: 23%;
+      box-shadow: 0 .4rem 1.1rem #090b1360;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.3rem, 4vw, 1.65rem);
+      line-height: 1.15;
+      letter-spacing: -.025em;
+    }
+
+    .app-info p { margin: .45rem 0 0; color: #d4d3e0; }
+
+    .join {
+      display: grid;
+      place-items: center;
+      min-height: 3.15rem;
+      padding: .6rem .9rem;
+      border-radius: .85rem;
+      color: var(--ink);
+      background: var(--button);
+      font-weight: 650;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .join:hover { filter: brightness(1.07); }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+
+    footer {
+      margin-top: 1.65rem;
+      color: #c6c8d7;
+      font-size: .9375rem;
+    }
+
+    footer a { color: #f7f4ef; text-underline-offset: .2em; }
+
+    :lang(zh-Hans) h1 {
+      font-family: system-ui, sans-serif;
+      font-size: clamp(1.65rem, 7vw, 3.8rem);
+      font-weight: 650;
+      letter-spacing: -.025em;
+    }
+
+    @media (max-width: 42rem) {
+      main { max-width: 31rem; padding: 2.6rem 1.05rem 1.75rem; }
+      .apps { grid-template-columns: 1fr; gap: .85rem; }
+      .app { gap: 1.05rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 data-zh="加入 TestFlight 测试">TestFlight betas</h1>
+      <p data-zh="选择你想试用的 App，在 TestFlight 里接受邀请。">Choose an app and accept its invitation in Apple TestFlight.</p>
+    </header>
+
+    <div class="apps">
+      <article class="app" aria-labelledby="caretaker-title">
+        <div class="app-info">
+          <img src="caretaker.png" width="256" height="256" alt="">
+          <div>
+            <h2 id="caretaker-title">caretaker.</h2>
+            <p data-zh="用一张表盘掌握日常。">Keep track of daily life on a watch-inspired dial.</p>
+          </div>
+        </div>
+        <a class="join" href="https://testflight.apple.com/join/kQeF6FV2" data-zh="加入 caretaker. 测试">Join the caretaker. beta</a>
+      </article>
+
+      <article class="app scenestep" aria-labelledby="scenestep-title">
+        <div class="app-info">
+          <img src="scenestep.png" width="256" height="256" alt="">
+          <div>
+            <h2 id="scenestep-title">SceneStep</h2>
+            <p data-zh="把一个愿望变成看得见的场景和今天的一步。">Picture what you want, then take one small step today.</p>
+          </div>
+        </div>
+        <a class="join" href="https://testflight.apple.com/join/37xDyRET" data-zh="加入 SceneStep 测试">Join the SceneStep beta</a>
+      </article>
+    </div>
+
+    <footer>
+      <span data-zh="还没装 TestFlight？">New to TestFlight?</span>
+      <a href="https://apps.apple.com/app/testflight/id899247664" data-zh="去 App Store 下载">Get it from the App Store</a>
+    </footer>
+  </main>
+
+  <script>
+    if (/^zh(?:-|$)/i.test(navigator.language)) {
+      document.documentElement.lang = 'zh-Hans';
+      document.title = '加入 TestFlight 测试 · caretaker. 与 SceneStep';
+      for (const element of document.querySelectorAll('[data-zh]')) {
+        element.textContent = element.dataset.zh;
+      }
+    }
+  </script>
+</body>
+</html>
