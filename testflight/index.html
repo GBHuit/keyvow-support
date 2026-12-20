@@ -187,7 +187,8 @@
       },
     };
 
-    const signupEndpoint = window.location.hostname === 'shanhece.net'
+    const standalone = window.location.hostname === 'shanhece.net';
+    const signupEndpoint = standalone
       ? 'https://caretaker-scenestep-beta.awaresycamore16.chatgpt.site/api/signup'
       : '/api/signup';
     const form = document.getElementById('signup-form');
@@ -223,7 +224,7 @@
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ email: email.value.trim(), website: website.value }),
-          credentials: 'same-origin',
+          credentials: 'omit',
           redirect: 'error',
           cache: 'no-store',
           signal: controller.signal,
@@ -261,15 +262,40 @@
 
     form.hidden = false;
     document.getElementById('signup-fallback').hidden = true;
-    if (document.documentElement.dataset.closed === 'true') {
-      state = 'closed';
-      email.disabled = true;
-      submit.disabled = true;
-      document.getElementById('signup-consent').hidden = true;
-      document.getElementById('instructions').hidden = true;
-      feedback.textContent = isChinese
-        ? '我还在准备测试版，暂时不用填邮箱。'
-        : 'I’m still getting the apps ready. No need to enter your email yet.';
+    function availability(open, note = '') {
+      state = open ? 'ready' : 'closed';
+      email.disabled = submit.disabled = !open;
+      document.getElementById('signup-consent').hidden = !open;
+      document.getElementById('instructions').hidden = !open;
+      document.documentElement.dataset.closed = String(!open);
+      feedback.textContent = open ? '' : note;
+    }
+    const paused = isChinese
+      ? '我还在准备测试版，暂时不用填邮箱。'
+      : 'I’m still getting the apps ready. No need to enter your email yet.';
+    async function checkAvailability() {
+      if (state === 'received' || state === 'sending') return;
+      availability(false, isChinese ? '正在确认测试是否开放…' : 'Checking availability…');
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 8000);
+      try {
+        const response = await fetch(new URL('/api/availability', signupEndpoint), {
+          credentials: 'omit', redirect: 'error', cache: 'no-store', signal: controller.signal
+        });
+        if (!response.ok) throw Error('Unavailable');
+        const data = await response.json();
+        availability(data?.open === true, paused);
+      } catch {
+        availability(false, isChinese ? '暂时连不上，稍后刷新一下页面吧。' : 'Can’t connect right now. Please refresh later.');
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+    if (standalone) {
+      checkAvailability();
+      window.addEventListener('pageshow', event => { if (event.persisted) checkAvailability(); });
+    } else if (document.documentElement.dataset.closed === 'true') {
+      availability(false, paused);
     }
   </script>
 </body>
