@@ -259,7 +259,7 @@
         <header>
           <p class="platform">Apple TestFlight</p>
           <h1 data-zh="一次报名，试用两款 App">Try both betas</h1>
-          <p class="intro" data-zh="提交一次邮箱，即可申请两款 App 的测试邀请。体验两款 App 需要 iOS 26 或更新版本。">Sign up once to request a TestFlight invitation for each app. To try both apps, you’ll need iOS 26 or later.</p>
+          <p class="intro" data-zh="填一次邮箱，分别接受 Apple 发来的两份邀请。体验两款 App 需要 iOS 26 或更新版本。">Enter your email once, then accept each of Apple’s two invitations. To try both apps, you’ll need iOS 26 or later.</p>
         </header>
 
         <div class="apps">
@@ -298,7 +298,7 @@
             <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
           </div>
 
-          <button id="signup-submit" type="submit" data-zh="申请两个测试邀请">Request both invites</button>
+          <button id="signup-submit" type="submit" data-zh="报名参加两个测试">Request both invites</button>
           <p class="consent" id="signup-consent" data-zh="报名即同意我们仅用这个邮箱处理这两款 App 的 TestFlight 邀请。处理完毕后，我们会从报名队列删除邮箱。Apple 仍会保留你的 TestFlight 测试者记录。">By signing up, you agree that we’ll use your email only to process these two TestFlight invitations. We remove it from our sign-up queue after processing. Apple keeps your TestFlight tester record.</p>
         </form>
 
@@ -429,6 +429,15 @@
 
     form.hidden = false;
     document.getElementById('signup-fallback').hidden = true;
+    if (document.documentElement.dataset.closed === 'true') {
+      state = 'closed';
+      email.disabled = true;
+      submit.disabled = true;
+      document.getElementById('signup-consent').hidden = true;
+      feedback.textContent = isChinese
+        ? '报名暂未开放。两款 App 都可供外部测试后，请刷新页面再报名。'
+        : 'Sign-up is paused. Refresh this page once both betas are available.';
+    }
   </script>
 </body>
 </html>
