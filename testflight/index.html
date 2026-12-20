@@ -3,183 +3,432 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101321">
-  <meta name="description" content="Join the caretaker. and SceneStep betas in Apple TestFlight.">
-  <meta property="og:title" content="TestFlight betas">
-  <meta property="og:description" content="Choose caretaker. or SceneStep and join in TestFlight.">
+  <meta name="theme-color" content="#131524">
+  <meta name="description" content="Sign up once for the caretaker. and SceneStep betas on Apple TestFlight.">
+  <meta property="og:title" content="Join the TestFlight betas">
+  <meta property="og:description" content="One signup for caretaker. and SceneStep.">
   <link rel="canonical" href="https://shanhece.net/testflight/">
-  <title>TestFlight betas · caretaker. &amp; SceneStep</title>
+  <title>TestFlight sign-up · caretaker. &amp; SceneStep</title>
   <style>
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
 
     html { color-scheme: dark; }
 
     body {
+      min-height: 100vh;
       min-height: 100svh;
       margin: 0;
-      color: #f7f4ef;
       background:
-        radial-gradient(ellipse at 14% 16%, #233151 0, transparent 44%),
-        radial-gradient(ellipse at 93% 73%, #302143 0, transparent 43%),
-        #101321;
-      font: 1rem/1.55 system-ui, sans-serif;
+        radial-gradient(ellipse at 9% 3%, #273454 0, transparent 53%),
+        radial-gradient(ellipse at 110% 88%, #372441 0, transparent 52%),
+        #131524;
+      color: #f9f4ea;
+      font: 1rem/1.5 system-ui, -apple-system, sans-serif;
     }
 
     main {
-      max-width: 59rem;
+      width: min(100%, 72rem);
       margin: 0 auto;
-      padding: clamp(3rem, 10vh, 7rem) 1.5rem 2.5rem;
+      padding: clamp(3rem, 12vh, 8rem) clamp(1rem, 4vw, 3rem) 2rem;
     }
 
-    header { margin-bottom: clamp(1.75rem, 5vh, 3rem); }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(2rem, 6.4vw, 5rem);
+    }
+
+    .platform {
+      margin: 0 0 .9rem;
+      color: #eed6a5;
+      font-size: .875rem;
+      font-weight: 650;
+      letter-spacing: .075em;
+    }
+
+    h1, h2, h3 { margin: 0; }
 
     h1 {
-      margin: 0;
-      font: 400 clamp(2.7rem, 7vw, 5rem)/1.04 Georgia, serif;
-      letter-spacing: -.045em;
+      max-width: 12ch;
+      font: 400 clamp(3.6rem, 7vw, 6rem)/.99 Georgia, serif;
+      letter-spacing: -.055em;
+      text-wrap: balance;
     }
 
-    header p {
-      max-width: 36rem;
-      margin: .85rem 0 0;
-      color: #c6c8d7;
-      font-size: 1.0625rem;
+    .intro {
+      max-width: 31rem;
+      margin: 1rem 0 0;
+      color: #d0ccda;
+      font-size: clamp(.98rem, 2vw, 1.13rem);
     }
 
     .apps {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1rem;
+      gap: .75rem;
+      margin-top: clamp(1.3rem, 3.2vw, 2.45rem);
     }
 
     .app {
-      --panel: #161d2e;
-      --light: #293b5a;
-      --button: #ebd7a8;
-      --ink: #201b11;
-      display: grid;
-      grid-template-rows: 1fr auto;
-      gap: 1.5rem;
-      padding: clamp(1.15rem, 4vw, 1.9rem);
-      border: 1px solid #ffffff24;
-      border-radius: 1.5rem;
-      background: radial-gradient(ellipse at top left, var(--light), transparent 80%), var(--panel);
-      box-shadow: 0 1rem 2.5rem #090b1330;
+      --app-glow: #2d3b5b;
+      min-width: 0;
+      padding: .9rem;
+      border: 1px solid #fff2;
+      border-radius: 1.05rem;
+      background: radial-gradient(ellipse at top left, var(--app-glow), transparent 86%), #171c2c;
     }
 
-    .scenestep {
-      --panel: #21192e;
-      --light: #423254;
-      --button: #e5d5fb;
-      --ink: #211632;
+    .app.scenestep {
+      --app-glow: #453455;
+      background-color: #211a2c;
     }
 
-    .app-info {
-      display: grid;
-      grid-template-columns: auto minmax(0, 1fr);
+    .app-title {
+      display: flex;
       align-items: center;
-      gap: clamp(.9rem, 3vw, 1.45rem);
+      gap: .6rem;
     }
 
     .app img {
-      width: clamp(3.75rem, 10vw, 5.15rem);
-      height: auto;
+      display: block;
+      width: 2.5rem;
+      height: 2.5rem;
+      flex: 0 0 auto;
       border-radius: 23%;
-      box-shadow: 0 .4rem 1.1rem #090b1360;
+      box-shadow: 0 0 0 1px #ffffff18, 0 .25rem .7rem #08081460;
     }
 
-    h2 {
-      margin: 0;
-      font-size: clamp(1.3rem, 4vw, 1.65rem);
+    .app h2 {
+      font-size: clamp(.95rem, 1.7vw, 1.11rem);
       line-height: 1.15;
-      letter-spacing: -.025em;
+      letter-spacing: -.02em;
     }
 
-    .app-info p { margin: .45rem 0 0; color: #d4d3e0; }
-
-    .join {
-      display: grid;
-      place-items: center;
-      min-height: 3.15rem;
-      padding: .6rem .9rem;
-      border-radius: .85rem;
-      color: var(--ink);
-      background: var(--button);
-      font-weight: 650;
-      text-align: center;
-      text-decoration: none;
+    .app p {
+      margin: .68rem 0 0;
+      color: #d9d3e1;
+      font-size: .84rem;
+      line-height: 1.4;
     }
 
-    .join:hover { filter: brightness(1.07); }
-    a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+    .signup {
+      padding: clamp(1.35rem, 4vw, 2.6rem);
+      border: 1px solid #d4bed645;
+      border-radius: 1.5rem;
+      background: linear-gradient(145deg, #262337, #1a1b2b 82%);
+      box-shadow: 0 1.4rem 3.5rem #0c0d173d;
+    }
+
+    .signup h2 {
+      font: 400 clamp(1.85rem, 4.1vw, 2.65rem)/1.12 Georgia, serif;
+      letter-spacing: -.035em;
+    }
+
+    .signup form { position: relative; margin-top: 1.35rem; }
+
+    label {
+      display: block;
+      margin-bottom: .4rem;
+      font-size: .91rem;
+      font-weight: 550;
+    }
+
+    input[type="email"], button {
+      width: 100%;
+      min-height: 3.2rem;
+      border: 1px solid transparent;
+      border-radius: .7rem;
+      font: inherit;
+    }
+
+    input[type="email"] {
+      padding: .72rem .85rem;
+      border-color: #655e72;
+      background: #141523;
+      color: #f9f4ea;
+    }
+
+    input[type="email"]::placeholder { color: #ada6b7; }
+
+    button {
+      margin-top: .72rem;
+      padding: .65rem 1rem;
+      background: #efd3a0;
+      color: #271b22;
+      font-weight: 680;
+      cursor: pointer;
+      transition: background-color .16s ease;
+    }
+
+    button:hover:not(:disabled) { background: #ffe5b6; }
+    button:disabled { opacity: .7; cursor: wait; }
+
+    .consent, .fallback {
+      margin: .9rem 0 0;
+      color: #c4bdcd;
+      font-size: .82rem;
+      line-height: 1.5;
+    }
+
+    .trap {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      clip-path: inset(50%);
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .feedback { margin: 0; }
+
+    .feedback:not(:empty) {
+      margin-top: .85rem;
+      padding: .7rem .8rem;
+      border: 1px solid #ffffff28;
+      border-radius: .65rem;
+      background: #ffffff09;
+      color: #eee8f2;
+      font-size: .9rem;
+    }
+
+    .feedback[data-state="error"] { color: #ffd1c8; }
+
+    .feedback[data-state="success"] {
+      padding: .9rem 1rem;
+      border-color: #94c5a838;
+      background: #22403544;
+      color: #d9f3e3;
+    }
+
+    a:focus-visible, input:focus-visible, button:focus-visible, .feedback:focus-visible {
+      outline: 2px solid #f7d7a3;
+      outline-offset: 3px;
+    }
 
     footer {
-      margin-top: 1.65rem;
-      color: #c6c8d7;
-      font-size: .9375rem;
+      margin-top: clamp(1.3rem, 4vw, 2.45rem);
+      color: #c4bdcd;
+      font-size: .9rem;
     }
 
-    footer a { color: #f7f4ef; text-underline-offset: .2em; }
+    footer a { color: #f9f4ea; text-underline-offset: .19em; }
+    footer a:hover { color: #ffe5b6; }
 
-    :lang(zh-Hans) h1 {
-      font-family: system-ui, sans-serif;
-      font-size: clamp(1.65rem, 7vw, 3.8rem);
-      font-weight: 650;
-      letter-spacing: -.025em;
+    :lang(zh-Hans) h1, :lang(zh-Hans) .signup h2 {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-weight: 680;
+      letter-spacing: -.035em;
     }
 
-    @media (max-width: 42rem) {
-      main { max-width: 31rem; padding: 2.6rem 1.05rem 1.75rem; }
-      .apps { grid-template-columns: 1fr; gap: .85rem; }
-      .app { gap: 1.05rem; }
+    :lang(zh-Hans) h1 { font-size: clamp(2.45rem, 5.8vw, 4.5rem); }
+    :lang(zh-Hans) .signup h2 { font-size: clamp(1.5rem, 3.4vw, 2rem); }
+
+    @media (max-width: 51rem) {
+      main {
+        max-width: 36rem;
+        padding-top: clamp(1.6rem, 6vh, 3rem);
+      }
+
+      .layout { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; }
+      .platform { margin-bottom: .55rem; }
+      h1 { max-width: none; font-size: clamp(2.85rem, 9vw, 4.4rem); }
+      .intro { margin-top: .62rem; }
+      .signup form { margin-top: .95rem; }
+    }
+
+    @media (max-width: 25rem) {
+      .apps { gap: .55rem; }
+      .app { padding: .63rem; }
+      .app-title { gap: .42rem; }
+      .app img { width: 2rem; height: 2rem; }
+      .app p { margin-top: .48rem; font-size: .79rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      button { transition: none; }
     }
   </style>
 </head>
 <body>
   <main>
-    <header>
-      <h1 data-zh="加入 TestFlight 测试">TestFlight betas</h1>
-      <p data-zh="选择你想试用的 App，在 TestFlight 里接受邀请。">Choose an app and accept its invitation in Apple TestFlight.</p>
-    </header>
+    <div class="layout">
+      <div>
+        <header>
+          <p class="platform">Apple TestFlight</p>
+          <h1 data-zh="一次报名，试用两款 App">Try both betas</h1>
+          <p class="intro" data-zh="提交一次邮箱，即可申请两款 App 的测试邀请。体验两款 App 需要 iOS 26 或更新版本。">Sign up once to request a TestFlight invitation for each app. To try both apps, you’ll need iOS 26 or later.</p>
+        </header>
 
-    <div class="apps">
-      <article class="app" aria-labelledby="caretaker-title">
-        <div class="app-info">
-          <img src="caretaker.png" width="256" height="256" alt="">
-          <div>
-            <h2 id="caretaker-title">caretaker.</h2>
-            <p data-zh="用一张表盘掌握日常。">Keep track of daily life on a watch-inspired dial.</p>
-          </div>
-        </div>
-        <a class="join" href="https://testflight.apple.com/join/kQeF6FV2" data-zh="加入 caretaker. 测试">Join the caretaker. beta</a>
-      </article>
+        <div class="apps">
+          <article class="app" aria-labelledby="caretaker-title">
+            <div class="app-title">
+              <img src="caretaker.png" width="256" height="256" alt="">
+              <h2 id="caretaker-title">caretaker.</h2>
+            </div>
+            <p data-zh="体验表盘、翻转和切换款式。需要 iOS 26 或更新版本。">Explore the dial, flip it over, and switch styles. Requires iOS 26 or later.</p>
+          </article>
 
-      <article class="app scenestep" aria-labelledby="scenestep-title">
-        <div class="app-info">
-          <img src="scenestep.png" width="256" height="256" alt="">
-          <div>
-            <h2 id="scenestep-title">SceneStep</h2>
-            <p data-zh="把一个愿望变成看得见的场景和今天的一步。">Picture what you want, then take one small step today.</p>
-          </div>
+          <article class="app scenestep" aria-labelledby="scenestep-title">
+            <div class="app-title">
+              <img src="scenestep.png" width="256" height="256" alt="">
+              <h2 id="scenestep-title">SceneStep</h2>
+            </div>
+            <p data-zh="把愿望变成看得见的场景，今天就迈出一步。需要 iOS 18 或更新版本。">Picture what you want, then take one small step today. Requires iOS 18 or later.</p>
+          </article>
         </div>
-        <a class="join" href="https://testflight.apple.com/join/37xDyRET" data-zh="加入 SceneStep 测试">Join the SceneStep beta</a>
-      </article>
+      </div>
+
+      <section class="signup" aria-labelledby="signup-title">
+        <h2 id="signup-title" data-zh="申请测试邀请">Request your invites</h2>
+
+        <p class="fallback" id="signup-fallback">
+          Enable JavaScript to sign up. <span lang="zh-Hans">请启用 JavaScript 后报名。</span>
+        </p>
+
+        <form id="signup-form" method="post" action="/api/signup" hidden>
+          <label for="email" data-zh="邮箱地址">Email address</label>
+          <input id="email" type="email" placeholder="you@example.com" maxlength="254" autocomplete="email"
+                 autocapitalize="none" spellcheck="false" aria-describedby="signup-consent" required>
+
+          <div class="trap" aria-hidden="true">
+            <label for="website">Leave this field blank</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button id="signup-submit" type="submit" data-zh="申请两个测试邀请">Request both invites</button>
+          <p class="consent" id="signup-consent" data-zh="报名即同意我们仅用这个邮箱处理这两款 App 的 TestFlight 邀请。处理完毕后，我们会从报名队列删除邮箱。Apple 仍会保留你的 TestFlight 测试者记录。">By signing up, you agree that we’ll use your email only to process these two TestFlight invitations. We remove it from our sign-up queue after processing. Apple keeps your TestFlight tester record.</p>
+        </form>
+
+        <p class="feedback" id="signup-feedback" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></p>
+      </section>
     </div>
 
     <footer>
-      <span data-zh="还没装 TestFlight？">New to TestFlight?</span>
-      <a href="https://apps.apple.com/app/testflight/id899247664" data-zh="去 App Store 下载">Get it from the App Store</a>
+      <span data-zh="还没安装 TestFlight？">Need TestFlight?</span>
+      <a href="https://apps.apple.com/app/testflight/id899247664" data-zh="从 App Store 下载">Download it from the App Store</a>
     </footer>
   </main>
 
   <script>
-    if (/^zh(?:-|$)/i.test(navigator.language)) {
+    const isChinese = /^zh(?:-|$)/i.test(navigator.language);
+    const language = isChinese ? 'zh' : 'en';
+
+    if (isChinese) {
       document.documentElement.lang = 'zh-Hans';
-      document.title = '加入 TestFlight 测试 · caretaker. 与 SceneStep';
+      document.title = 'TestFlight 测试报名 · caretaker. 与 SceneStep';
       for (const element of document.querySelectorAll('[data-zh]')) {
         element.textContent = element.dataset.zh;
       }
     }
+
+    const messages = {
+      pending: {
+        en: 'Sending your request…',
+        zh: '正在提交报名…',
+      },
+      received: {
+        en: 'Request received. Apple will email you for each beta you haven’t joined. If you’re new to both, accept the two invitations separately.',
+        zh: '已收到报名。Apple 会为你尚未加入的测试分别发邮件。如果两款都还没加入，请分别接受两份邀请。',
+      },
+      invalid: {
+        en: 'Check your email address and try again.',
+        zh: '请检查邮箱地址后再试。',
+      },
+      offline: {
+        en: 'You appear to be offline. Reconnect and try again.',
+        zh: '当前似乎没有网络连接，请联网后重试。',
+      },
+      limited: {
+        en: 'Too many requests. Give it a moment and try again.',
+        zh: '请求过于频繁，请稍等再试。',
+      },
+      unavailable: {
+        en: 'Sign-up is temporarily unavailable. Please try again in a few minutes.',
+        zh: '报名服务暂时不可用，请几分钟后重试。',
+      },
+      uncertain: {
+        en: 'We couldn’t confirm your request. Please check your connection and try again.',
+        zh: '暂时无法确认是否提交成功，请检查网络后重试。',
+      },
+    };
+
+    const signupEndpoint = window.location.hostname === 'shanhece.net'
+      ? 'https://caretaker-scenestep-beta.awaresycamore16.chatgpt.site/api/signup'
+      : '/api/signup';
+    const form = document.getElementById('signup-form');
+    const email = document.getElementById('email');
+    const website = document.getElementById('website');
+    const submit = document.getElementById('signup-submit');
+    const feedback = document.getElementById('signup-feedback');
+    let state = 'ready';
+
+    function showMessage(message, appearance) {
+      feedback.dataset.state = appearance;
+      feedback.textContent = messages[message][language];
+    }
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (state !== 'ready') return;
+      if (!email.reportValidity()) return;
+      if (navigator.onLine === false) {
+        showMessage('offline', 'error');
+        return;
+      }
+
+      const controller = new AbortController();
+      const timer = window.setTimeout(() => controller.abort(), 15000);
+      state = 'sending';
+      submit.disabled = true;
+      form.setAttribute('aria-busy', 'true');
+      showMessage('pending', 'pending');
+
+      try {
+        const response = await fetch(signupEndpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email: email.value.trim(), website: website.value }),
+          credentials: 'same-origin',
+          redirect: 'error',
+          cache: 'no-store',
+          signal: controller.signal,
+        });
+
+        if (response.status === 202) {
+          const receipt = await response.json().catch(() => null);
+          if (receipt?.accepted !== true) {
+            showMessage('unavailable', 'error');
+            return;
+          }
+          state = 'received';
+          form.reset();
+          form.hidden = true;
+          showMessage('received', 'success');
+          feedback.focus();
+        } else if (response.status === 429) {
+          showMessage('limited', 'error');
+        } else if (response.status === 400 || response.status === 422) {
+          showMessage('invalid', 'error');
+        } else {
+          showMessage('unavailable', 'error');
+        }
+      } catch {
+        showMessage(navigator.onLine === false ? 'offline' : 'uncertain', 'error');
+      } finally {
+        window.clearTimeout(timer);
+        form.removeAttribute('aria-busy');
+        if (state !== 'received') {
+          state = 'ready';
+          submit.disabled = false;
+        }
+      }
+    });
+
+    form.hidden = false;
+    document.getElementById('signup-fallback').hidden = true;
   </script>
 </body>
 </html>
